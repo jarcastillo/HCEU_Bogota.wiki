@@ -24,7 +24,7 @@ La arquitectura de servicios que relaciona los servicios **OneSait** con la plat
 Los grupos son agrupaciones de canales que permiten organizar la *visualización, despliegue y activación* de los mismos. Para los servicios de **OneSait** se han creado los siguientes grupos:
 
 - [MPI](https://github.com/jarcastillo/HCEU_Bogota/wiki/MPI): Grupo con los canales que permiten las operaciones de MPI de **OneSait**
-- [Formua Medica](https://github.com/jarcastillo/HCEU_Bogota/wiki/Formula): Grupo con los canales que permiten la registrar la traza del ciclo de vida de una fórmula médica (desde la prescripción hasta la dispensación) ambulatoria  de medicamentos en **OneSait**
+- [Formula Medica](https://github.com/jarcastillo/HCEU_Bogota/wiki/Formula): Grupo con los canales que permiten la registrar la traza del ciclo de vida de una fórmula médica (desde la prescripción hasta la dispensación) ambulatoria  de medicamentos en **OneSait**
 - [HCEU](https://github.com/jarcastillo/HCEU_Bogota/wiki/HCEU): Grupo con los canales que permiten la administración de la historia clínica electrónica de un paciente en **OneSait**
 
 ***En cada grupo se detallaran los flujos funcionales de cada servicio y los canales que lo soportan***
