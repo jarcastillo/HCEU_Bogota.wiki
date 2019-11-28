@@ -18,5 +18,5 @@ Este documento ha sido redactado para facilitar la comprensión de desarrollador
 1. *Nueva prescripción*: Operación realizada por el HIS en la cual crea una nueva fórmula medica para su dispensación local o externa. 
    - Operación: El detalle de la operación la define la siguiente Imagen
    - Canales: Los canales asociados con la operación son los siguientes
-              - [RECEPCION_FORMULA_MEDICA](hhttps://github.com/jarcastillo/HCEU_Bogota/wiki/Formula_canales_recepcion_formula): canal que se expone el servicio de recepción de Formulas medicas para ser consumido por los HIS
-              - [GESTOR-FORMULA-MEDICA](hhttps://github.com/jarcastillo/HCEU_Bogota/wiki/Formula_canales_gestor_formula): canal que se consume los servicios que expone **OneSait** en su modelo de Fórmula Médicas
+     - [RECEPCION_FORMULA_MEDICA](https://github.com/jarcastillo/HCEU_Bogota/wiki/Formula_canales_recepcion_formula): canal que expone el servicio de recepción de Formulas medicas para ser consumido por los HIS
+     - [GESTOR-FORMULA-MEDICA](https://github.com/jarcastillo/HCEU_Bogota/wiki/Formula_canales_gestor_formula): canal que consume los servicios que expone **OneSait** en su modulo de Fórmula Médica
