@@ -7,17 +7,17 @@
 
 ## Definición:
 
-En este documento se detalla la documentación asociada a los procesos que soportan la operación de OneSait y que se ejecutan a nivel de capa del ESB Mirth C.
+En este documento se detalla la documentación asociada a los procesos que soportan la operación de **OneSait** y que se ejecutan a nivel de capa del **ESB Mirth Connect**[^1].
 
-El contenido ha sido redactado para facilitar la comprensión de desarrolladores o analístas, responsables de la implementación del proyecto.
+El contenido de esta documentación sirve para especificar la relación directa entre los servicios que expone y consume **OneSait** cuyo flujo de mensajería es soportado por los canales desarrollados en el **ESB Mirth Connect**, detallando la lógica funcional de cada [grupo](https://github.com/jarcastillo/HCEU_Bogota/wiki/grupos) de servicios y las especificaciones técnicas de cada [canal](https://github.com/jarcastillo/HCEU_Bogota/wiki/canales) de los mismos.
 
-El alcance de la presente guía es describir la estructura específica de un documento electrónico CDA de reporte diagnóstico de imagenología.  Las características generales (CDA Header y CDA Body) que comparte con los demás tipos de documentos que han sido diseñados para la *Secretaría Distrital de Salud de Bogotá D.C*, han sido abordados en la guía de implementación general [CDA Clinical Document Architecture](https://bitbucket.org/indrahcebog/cda/wiki/Home).
-
-Un documento clínico de laboratorio o CDA de laboratorio es una reporte de pruebas diagnósticas, que cumple con la sintaxis, semántica y reglas de conformidad del estándar HL7 CDA R2.
-
-Su finalidad es el intercambio electrónico de reportes de imagenología diagnóstica.
+Este documento ha sido redactado para facilitar la comprensión de desarrolladores y/o analistas, responsables de la implementación, soporte y mejora de los servicios de **OneSait** sobre la plataforma **Mirth Connect** .
 
 ## Estructura general.
+
+La arquitectura de servicios que relaciona los servicios **OneSait** con la plataforma **Mirth Connect** se detalle en la siguiente Imagen 
+
+![OneSait_Mirth](https://user-images.githubusercontent.com/58235003/69813405-21ff6480-11c0-11ea-9eac-3e0d04bf4f4f.png)
 
 ### Encabezado (CDA Header).
 
@@ -788,6 +788,6 @@ A continuación se presenta un ejemplo de un CDA de imagenología diagnóstica.
 
 
 
-[^1]: Alschuler L, Dolin R, Boyer S. HL7 Clinical Document Architecture, Release 2.0. Health Level Seven®, Inc. Secc 4.3.6  Entry Acts.
+[^1]: Tambien conocido como [Nextgen Connect](https://www.nextgen.com/products-and-services/integration-engine).
 [^2]: Health Level Seven®, Inc. HL7 Reference Information Model.
 [^3]: Ibid
