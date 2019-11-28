@@ -1,13 +1,13 @@
 # Documentación proyecto HCEU
 
 * **Versión del documento:** 0.1
-* **Autor:** Jaime Alberto Ramírez Castillo <jarcastillo@indracompany.com>
+* **Autor:** Jaime Alberto Ramirez Castillo <jarcastillo@indracompany.com>
 * **Compañía:** Indra Colombia.
 * **Fecha:** 2019-11-27
 
 ## Definición:
 
-En este documento se detalla la documentación asociada a los procesos que soportan la operación de **OneSait** y que se ejecutan a nivel de capa del **ESB Mirth Connect**[^1].
+En este documento se detalla la documentación asociada a los procesos que soportan la operación de los distintos modulos de **OneSait** y que se ejecutan a nivel de capa del **ESB Mirth Connect**[^1].
 
 El contenido de esta documentación sirve para especificar la relación directa entre los servicios que expone y consume **OneSait** cuyo flujo de mensajería es soportado por los canales desarrollados en el **ESB Mirth Connect**, detallando la lógica funcional de cada [grupo](#Grupos) de servicios y las especificaciones técnicas de cada [canal](#Canales) de los mismos.
 
