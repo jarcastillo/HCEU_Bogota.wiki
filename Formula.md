@@ -1,4 +1,4 @@
-# Fórmula Médica - Documentación.
+# Grupo Fórmula Médica - Documentación OneSait.
 
 * **Versión del documento:** 0.1
 * **Autor:** Jaime Alberto Ramírez Castillo <jarcastillo@indracompany.com>
