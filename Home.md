@@ -8,7 +8,7 @@
 ## Definición:
 
 En este documento se detalla la documentación asociada a los procesos que soportan la operación de **OneSait** y que se ejecutan a nivel de capa del **ESB Mirth Connect**[^1].
- [here](#place-2)
+
 El contenido de esta documentación sirve para especificar la relación directa entre los servicios que expone y consume **OneSait** cuyo flujo de mensajería es soportado por los canales desarrollados en el **ESB Mirth Connect**, detallando la lógica funcional de cada [grupo](#Grupos) de servicios y las especificaciones técnicas de cada [canal](#Canales) de los mismos.
 
 Este documento ha sido redactado para facilitar la comprensión de desarrolladores y/o analistas, responsables de la implementación, soporte y mejora de los servicios de **OneSait** sobre la plataforma **Mirth Connect** .
@@ -25,9 +25,9 @@ Los grupos son agrupaciones de canales que permiten organizar la *visualización
 
 - [MPI](https://github.com/jarcastillo/HCEU_Bogota/wiki/MPI): Grupo con los canales que permiten las operaciones de MPI de **OneSait**
 - [Formua Medica](https://github.com/jarcastillo/HCEU_Bogota/wiki/Formula): Grupo con los canales que permiten la registrar la traza del ciclo de vida de una fórmula médica (desde la prescripción hasta la dispensación) ambulatoria  de medicamentos en **OneSait**
--[HCEU](https://github.com/jarcastillo/HCEU_Bogota/wiki/HCEU): Grupo con los canales que permiten la administración de la historia clínica electrónica de un paciente en **OneSait**
+- [HCEU](https://github.com/jarcastillo/HCEU_Bogota/wiki/HCEU): Grupo con los canales que permiten la administración de la historia clínica electrónica de un paciente en **OneSait**
 
-***En cada grupo se detallaran los flujos funcionales de cada servicio y los canales que lo soportan ***
+***En cada grupo se detallaran los flujos funcionales de cada servicio y los canales que lo soportan***
 
 En canales ponemos la data detallando como funciona un canal
 
